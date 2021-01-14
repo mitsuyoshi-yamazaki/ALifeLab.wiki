@@ -1,0 +1,19 @@
+`$ yarn add` で `package.json` の `dependencies`, `devDependencies` に追加される。
+
+- dependencies
+  - 自プロジェクトが他プロジェクトのdependencyであるときに参照される
+- devDependencies
+  - 自プロジェクトが最上位であるときに参照される
+  - 暗黙的にdependenciesを含む
+
+https://docs.npmjs.com/cli/v6/configuring-npm/package-json#dependencies
+
+### 追加
+
+```shell
+# 出力が多いためgrep
+$ yarn info package-name | grep name
+
+# devDependenciesに入れる際は yarn add --dev
+$ yarn add package-name
+```
