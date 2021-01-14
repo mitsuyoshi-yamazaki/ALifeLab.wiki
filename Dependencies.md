@@ -1,3 +1,6 @@
+# Dependencies
+## 全般
+
 `$ yarn add` で `package.json` の `dependencies`, `devDependencies` に追加される。
 
 - dependencies
@@ -17,3 +20,12 @@ $ yarn info package-name | grep name
 # devDependenciesに入れる際は yarn add --dev
 $ yarn add package-name
 ```
+
+## パッケージ
+
+- babel
+  - トランスパイルに必要らしい
+- webpack
+  - 複数のtsファイルをひとつのjsファイルに結合する過程に使用
+- webpack-dev-server
+  - ローカルホスティング
