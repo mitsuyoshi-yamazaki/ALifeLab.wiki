@@ -15,10 +15,19 @@ https://docs.npmjs.com/cli/v6/configuring-npm/package-json#dependencies
 
 ```shell
 # 出力が多いためgrep
-$ yarn info package-name | grep name
+$ yarn info <package name> | grep name
 
 # devDependenciesに入れる際は yarn add --dev
-$ yarn add package-name
+$ yarn add <package name>
+```
+
+## パッケージのアップデート
+```
+# minorバージョンの更新
+$ yarn upgrade <package name>
+
+# majorバージョン含めた更新
+$ yarn upgrade --latest <package name>
 ```
 
 ## パッケージ
