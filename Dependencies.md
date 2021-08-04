@@ -21,6 +21,11 @@ $ yarn info <package name> | grep name
 $ yarn add <package name>
 ```
 
+### 削除
+```shell
+$ yarn remove <package name>
+```
+
 ## パッケージのアップデート
 ```
 # minorバージョンの更新
