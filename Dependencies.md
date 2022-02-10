@@ -33,6 +33,9 @@ $ yarn upgrade <package name>
 
 # majorバージョン含めた更新
 $ yarn upgrade --latest <package name>
+
+# 全て更新
+$ yarn upgrade --latest
 ```
 
 ## パッケージ
