@@ -46,3 +46,6 @@ $ yarn upgrade --latest
   - 複数のtsファイルをひとつのjsファイルに結合する過程に使用
 - webpack-dev-server
   - ローカルホスティング
+
+## 他プロジェクト
+- https://github.com/mitsuyoshi-yamazaki/AntOS/wiki/How-to-update-dependencies
